@@ -1,2 +1,1 @@
-# algorithmization-part-3-labs
-repository for labs on algorithmization and programming (part 3)
+# lab_1(v19), lab_2(v4)
