@@ -8,8 +8,8 @@ fn main() {
     ];
 
     let mut max_neg: f32 = -100.0;
-    let mut max_neg_index: usize = 0;
-    let mut i: usize = 0;
+    let mut max_neg_index: i32 = 0;
+    let mut i: i32 = 0;
 
     while i < arr.len() {
         if arr[i] < 0.0 && arr[i] > max_neg {
@@ -20,7 +20,7 @@ fn main() {
     }
 
     let mut sum: f32 = 0.0;
-    let mut j: usize = 0;
+    let mut j: i32 = 0;
 
     while j < max_neg_index {
         sum = sum + arr[j] * arr[j];
